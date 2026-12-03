@@ -4,7 +4,7 @@ Kursa darba kods: pēc telpas zīmējuma (daudzstūris ar šķēršļiem) aprē�
 
 Optimizācijas kodols: simulētā rūdīšana (SA) pār rindu šuvju fāzēm ar dekoderu, kas atgriezumus pāro starp jebkurām rindām; kvalitāti novērtē pret pierādāmu apakšējo robežu un zināmiem optimumiem.
 
-> Izstrādāts kā praktiskais darbs LU kursā "Praktiskā kombinatoriālā optimizācija". Repozitorijs ir tikai kursa darbs; lietotne ir atsevišķā projektā.
+> Izstrādāts kā praktiskais darbs LU kursā "Praktiskā kombinatoriālā optimizācija".
 
 ## Kursa darbs
 
